@@ -1,0 +1,8 @@
+{
+  "filename": "u133x3p.db_3.2.3.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "u133x3p.db",
+  "source_ver": "src/contrib/u133x3p.db_3.2.3.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/u133x3p.db_3.2.3.tar.gz",
+  "version": "3.2.3"
+}
